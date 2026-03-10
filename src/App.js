@@ -8,6 +8,7 @@ import { MyTimer } from './Components/Timer';
 import { CardList } from './Components/Card';
 import { Quote } from './Components/Card2';
 import { Book,Book2} from './Components/Book';
+import {Card} from './Components/Cards/Cards'
 
 const obj = {name:'Irina', age:20};
 
@@ -16,7 +17,7 @@ function App() {
     <div className="App">
       <header className="App-header">
 
-
+    <Card></Card>
       {/* <User> </User> */}
      {/* <UserData></UserData> */}
      {/* <UserData2 user={obj}> </UserData2> */}
@@ -28,7 +29,7 @@ function App() {
      {/* дзззз */}
      {/* <Book text = " Объект state описывает внутреннее состояние компонента, он похож на props за тем исключением, что состояние определяется внутри компонента и доступно только из компонента. Если props представляет входные данные,которые передаются в компонент извне, то состояние хранит такие объекты, которые создаются в компоненте и полностью зависят от компонента."></Book> */}
 
-     <Book2></Book2>
+     {/* <Book2></Book2> */}
      
       </header>
     </div>
